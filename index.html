@@ -312,18 +312,17 @@ ul.plain li { margin: 0.3rem 0; }
 <section class="hero">
   <span class="eyebrow">Expert Integrado · Eventos</span>
   <h1>Guia de Instalação<span class="dot">.</span></h1>
-  <p>Siga na ordem. <strong>As 4 etapas são o mínimo para participar</strong> do evento e levam cerca de 30 minutos no total.</p>
+  <p>Siga na ordem. <strong>As 3 etapas são o mínimo para participar</strong> do evento e levam cerca de 20 minutos no total. Sem Terminal e sem digitar comandos.</p>
 </section>
 
 <section id="menu" aria-label="Mapa das etapas">
   <div class="route">
     <div class="lane lane-required">
       <div class="lane-head"><span class="lane-label">Obrigatório</span><span class="lane-note">antes do evento</span></div>
-      <div class="lane-cards" style="--cols:4">
+      <div class="lane-cards" style="--cols:3">
         <a href="#claude-pro" class="stop"><span class="stop-n">1</span><span class="stop-body"><span class="stop-title">Contratação do Claude ou do Codex</span><span class="stop-sub">A IA principal do dia</span></span><span class="stop-meta"><span class="tag">5 min</span><span class="tag">~US$ 20/mês</span></span></a>
-        <a href="#preparo" class="stop"><span class="stop-n">2</span><span class="stop-body"><span class="stop-title">Preparar o Computador</span><span class="stop-sub">Git e Node.js</span></span><span class="stop-meta"><span class="tag">10 min</span><span class="tag tag-free">Gratuito</span></span></a>
-        <a href="#claude-desktop" class="stop"><span class="stop-n">3</span><span class="stop-body"><span class="stop-title">Claude Desktop ou app do Codex</span><span class="stop-sub">O app onde você vai trabalhar</span></span><span class="stop-meta"><span class="tag">5 min</span><span class="tag tag-free">Gratuito</span></span></a>
-        <a href="#voice-ai" class="stop"><span class="stop-n">4</span><span class="stop-body"><span class="stop-title">Voice AI</span><span class="stop-sub">Falar em vez de digitar</span></span><span class="stop-meta"><span class="tag">5 min</span><span class="tag tag-free">Gratuito</span></span></a>
+        <a href="#claude-desktop" class="stop"><span class="stop-n">2</span><span class="stop-body"><span class="stop-title">Claude Desktop ou app do Codex</span><span class="stop-sub">O app, com uma pasta sua aberta</span></span><span class="stop-meta"><span class="tag">10 min</span><span class="tag tag-free">Gratuito</span></span></a>
+        <a href="#voice-ai" class="stop"><span class="stop-n">3</span><span class="stop-body"><span class="stop-title">Voice AI</span><span class="stop-sub">Falar em vez de digitar</span></span><span class="stop-meta"><span class="tag">5 min</span><span class="tag tag-free">Gratuito</span></span></a>
       </div>
     </div>
   </div>
@@ -352,7 +351,7 @@ ul.plain li { margin: 0.3rem 0; }
 
         <div class="callout callout-tip">
           <span class="callout-title">Qual plano contratar?</span>
-          <strong>Pro</strong> é o recomendado: <strong>US$ 20 por mês</strong>, ou US$ 17 por mês no plano anual, mais impostos. Atende o dia inteiro, já inclui o Claude Code e tem limite de uso suficiente. O <em>Free</em> tem limite muito baixo, e o <em>Max</em> só vale se você usa muito no dia a dia.
+          <strong>Pro</strong> é o recomendado: <strong>US$ 20 por mês</strong>, ou US$ 17 por mês no plano anual, mais impostos. Atende o dia inteiro, já inclui o Claude Code e tem limite de uso suficiente. O <em>Free</em> não inclui o Claude Code, e o <em>Max</em> só vale se você usa muito no dia a dia.
         </div>
 
         <h3>Como contratar</h3>
@@ -404,89 +403,18 @@ ul.plain li { margin: 0.3rem 0; }
 </section>
 
 <!-- Etapa 2 -->
-<section id="preparo" class="step-section">
+<section id="claude-desktop" class="step-section">
   <div class="step-inner">
     <div class="step-aside"><div class="big-n" aria-hidden="true">2</div></div>
     <div class="step-main">
       <div class="section-label"><span class="tag tag-req">Etapa 2 · Obrigatório</span><span class="tag tag-free">Gratuito</span></div>
-      <h2>Preparar o Computador</h2>
-      <p class="lead">Antes de instalar o app da etapa 3, instale duas ferramentas de apoio gratuitas: o <strong>Git</strong> e o <strong>Node.js</strong>. Leva cerca de 10 minutos e evita travas durante o evento.</p>
-      <figure class="video">
-        <div class="video-frame"><iframe src="https://player.scaleup.com.br/embed/1ce7fa7d4e78feb00a05bc16b365d73922177c61?autoplay=false" title="Vídeo: como instalar o Git e o Node.js" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
-        <figcaption class="video-cap">Vídeo passo a passo (3:13): Windows e, a partir de 1:58, Mac.</figcaption>
-      </figure>
+      <h2>Claude Desktop ou app do Codex</h2>
+      <p class="lead">Instale o aplicativo do caminho que você escolheu na etapa 1 e abra nele uma pasta do seu computador. É ali que você vai trabalhar durante o evento, sem abrir o Terminal e sem digitar comandos.</p>
 
       <div class="callout callout-tip">
-        <span class="callout-title">Por que preciso disso?</span>
-        O Claude Desktop (etapa 3) já vem com o Claude Code dentro, mas ele <strong>não</strong> instala o Git nem o Node.js. No Windows, a aba Code pede o Git na primeira vez que é aberta; e os aplicativos que você vai criar no evento geralmente precisam do Node.js para rodar no seu computador. Vale o mesmo para quem for usar o Codex.
+        <span class="callout-title">Não precisa instalar Git nem Node.js</span>
+        O Claude Desktop e o app do Codex funcionam sem eles. Se você já instalou, pode deixar como está.
       </div>
-
-      <h3>Como instalar</h3>
-      <div class="tabs" data-tabs="prep" role="tablist">
-        <button class="tab active" data-tab="win" type="button">Windows</button>
-        <button class="tab" data-tab="mac" type="button">Mac</button>
-      </div>
-
-      <div class="tab-panel" data-panel="prep:win">
-        <h3>1. Instalar o Git</h3>
-        <ol class="steps">
-          <li><span class="t">Acesse git-scm.com/downloads/win</span><span class="d"><a href="https://git-scm.com/downloads/win" target="_blank" rel="noopener noreferrer">git-scm.com/downloads/win</a>. Baixe o instalador 64-bit para Windows (primeiro link da página).</span></li>
-          <li><span class="t">Execute o instalador e avance em tudo</span><span class="d">O instalador mostra muitas telas de opções. Não mude nada: clique em <strong>Next</strong> até o fim e depois em <strong>Install</strong>. As opções padrão são exatamente as que precisamos.</span></li>
-        </ol>
-        <div class="callout callout-warn">
-          <span class="callout-title">A aba Code pediu o Git?</span>
-          Se o Claude Desktop já estava instalado e a aba Code mostrou um aviso pedindo o Git, é este passo que resolve. Instale, feche e abra o app de novo.
-        </div>
-
-        <h3>2. Instalar o Node.js</h3>
-        <ol class="steps">
-          <li><span class="t">Acesse nodejs.org/pt/download</span><span class="d"><a href="https://nodejs.org/pt/download" target="_blank" rel="noopener noreferrer">nodejs.org/pt/download</a>. Ignore o bloco de comandos no topo da página: é instalação via Docker, você não precisa dele.</span></li>
-          <li><span class="t">Desça até "Ou baixe uma versão pré-compilada"</span><span class="d">Confira se o seletor mostra <strong>Windows</strong> e clique no botão verde <strong>Instalador Windows (.msi)</strong>.</span></li>
-          <li><span class="t">Execute o instalador</span><span class="d">Abra o arquivo <code>.msi</code> baixado, aceite as opções padrão e clique em <strong>Next</strong> até o fim.</span></li>
-        </ol>
-      </div>
-
-      <div class="tab-panel" data-panel="prep:mac" hidden>
-        <h3>1. Ativar o Git</h3>
-        <p class="muted">No Mac, o Git vem junto com as "ferramentas de linha de comando" da Apple. Só precisa ativar.</p>
-        <ol class="steps">
-          <li><span class="t">Abra o Terminal</span><span class="d">Aperte <strong>Cmd + Espaço</strong>, digite <strong>Terminal</strong> e aperte <strong>Enter</strong>.</span></li>
-          <li><span class="t">Copie o comando abaixo, cole no Terminal e aperte Enter</span>
-            <div class="code"><pre>git --version</pre></div></li>
-          <li><span class="t">Siga conforme o que aparecer</span><span class="d">Apareceu uma janela perguntando se quer instalar as ferramentas de linha de comando? Clique em <strong>Instalar</strong>, aceite os termos e aguarde (5 a 10 min). Apareceu um número de versão (ex.: <code>git version 2.39</code>)? Seu Mac já está pronto, pule para o Node.js.</span></li>
-        </ol>
-
-        <h3>2. Instalar o Node.js</h3>
-        <ol class="steps">
-          <li><span class="t">Acesse nodejs.org/pt/download</span><span class="d"><a href="https://nodejs.org/pt/download" target="_blank" rel="noopener noreferrer">nodejs.org/pt/download</a>. Ignore o bloco de comandos no topo da página: é instalação via Docker, você não precisa dele.</span></li>
-          <li><span class="t">Desça até "Ou baixe uma versão pré-compilada"</span><span class="d">Troque o seletor para <strong>macOS</strong> e clique no botão verde <strong>Instalador macOS (.pkg)</strong>.</span></li>
-          <li><span class="t">Execute o instalador</span><span class="d">Abra o arquivo <code>.pkg</code> baixado, aceite as opções padrão e conclua.</span></li>
-        </ol>
-      </div>
-
-      <div class="callout">
-        <span class="callout-title">Precisa de conta no GitHub? Não.</span>
-        O Git é um programa que roda no seu computador. O GitHub é um site para publicar código na internet. São coisas diferentes, e nada no evento exige conta no GitHub.
-      </div>
-
-      <div class="callout callout-ok">
-        <span class="callout-title">Pronto quando</span>
-        <strong>Windows:</strong> o Git Bash aparece no menu Iniciar.<br>
-        <strong>Mac:</strong> <code>git --version</code> no Terminal mostra um número de versão.<br>
-        <strong>Os dois:</strong> <code>node --version</code> no terminal mostra a versão do Node, e a aba Code do Claude Desktop abre sem pedir nenhuma instalação.
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Etapa 3 -->
-<section id="claude-desktop" class="step-section">
-  <div class="step-inner">
-    <div class="step-aside"><div class="big-n" aria-hidden="true">3</div></div>
-    <div class="step-main">
-      <div class="section-label"><span class="tag tag-req">Etapa 3 · Obrigatório</span><span class="tag tag-free">Gratuito</span></div>
-      <h2>Claude Desktop ou app do Codex</h2>
-      <p class="lead">Instale o aplicativo do caminho que você escolheu na etapa 1. É nele que você vai trabalhar durante o evento, sem precisar digitar comandos.</p>
 
       <div class="tabs tabs-big" data-tabs="ia" role="tablist">
         <button class="tab active" data-tab="claude" type="button">Claude Desktop</button>
@@ -533,9 +461,23 @@ ul.plain li { margin: 0.3rem 0; }
           O Claude manda um <strong>link de verificação para o seu e-mail</strong> para validar o login. Abra o e-mail (no mesmo computador onde instalou o app) e clique no link. Sem isso, o login não termina. Não chegou em 1 ou 2 minutos? Confira a caixa de spam.
         </div>
 
+        <h3>Abrir uma pasta na aba Code</h3>
+        <ol class="steps">
+          <li><span class="t">Crie uma pasta de trabalho</span><span class="d">Pode ser uma pasta nova e vazia, por exemplo <code>Imersao</code> dentro de Documentos. O Claude trabalha com os arquivos dessa pasta.</span></li>
+          <li><span class="t">Clique na aba Code</span><span class="d">Fica no topo do app, ao lado de <strong>Início</strong>.</span></li>
+          <li><span class="t">Escolha a pasta</span><span class="d">Embaixo da caixa de mensagem, deixe o ambiente em <strong>Local</strong>. No seletor de pasta ao lado, clique em <strong>Open folder…</strong> (Abrir pasta…) e escolha a pasta que você criou.</span></li>
+          <li><span class="t">Mande a primeira mensagem</span><span class="d">Por exemplo: <em>o que tem nesta pasta?</em> Quando o Claude pedir permissão para uma ação, leia e clique em permitir.</span></li>
+        </ol>
+
+        <div class="callout callout-warn">
+          <span class="callout-title">Apareceu um pedido para instalar o Git?</span>
+          <strong>Mac:</strong> se surgir uma janela da Apple oferecendo instalar as "ferramentas de linha de comando", clique em <strong>Instalar</strong>, aceite os termos e aguarde (5 a 10 min). Não precisa abrir o Terminal.<br>
+          <strong>Windows:</strong> se a aba Code avisar <em>Git is required</em>, feche e abra o app para ele se atualizar (versões antigas pediam o Git). Continuou pedindo? Baixe o instalador em <a href="https://git-scm.com/downloads/win" target="_blank" rel="noopener noreferrer">git-scm.com/downloads/win</a>, clique em <strong>Next</strong> até o fim e abra o app de novo.
+        </div>
+
         <div class="callout callout-ok">
           <span class="callout-title">Pronto quando</span>
-          O app abre, você está logado e vê as abas no topo: <strong>Início</strong> e <strong>Code</strong>.
+          Você está logado, a aba <strong>Code</strong> mostra a sua pasta embaixo da caixa de mensagem e o Claude respondeu à primeira mensagem.
         </div>
 
         <div class="callout callout-tip">
@@ -572,8 +514,8 @@ ul.plain li { margin: 0.3rem 0; }
 
         <div class="tab-panel" data-panel="codexapp:mac" hidden>
           <div class="callout callout-warn">
-            <span class="callout-title">Só para Mac com chip Apple (M1 ou mais novo)</span>
-            Para saber o seu: menu Apple (canto superior esquerdo) → <strong>Sobre Este Mac</strong>. Se aparecer <strong>Intel</strong>, o app não serve. Nesse caso, siga pelo caminho do Claude (aba <strong>Claude Desktop</strong> acima e plano Claude Pro na etapa 1).
+            <span class="callout-title">Precisa do macOS 14 ou mais novo</span>
+            Vale para Mac com chip Apple e com Intel. Para conferir: menu Apple (canto superior esquerdo) → <strong>Sobre Este Mac</strong>. Versão mais antiga? Atualize em Ajustes do Sistema → Geral → Atualização de Software antes de instalar.
           </div>
           <ol class="steps">
             <li><span class="t">Acesse chatgpt.com/download</span><span class="d"><a href="https://chatgpt.com/download" target="_blank" rel="noopener noreferrer">chatgpt.com/download</a> (página oficial da OpenAI).</span></li>
@@ -594,17 +536,22 @@ ul.plain li { margin: 0.3rem 0; }
           <span class="callout-title">Pronto quando</span>
           A pasta aparece na barra lateral e a caixa de mensagem mostra <strong>Pergunte qualquer coisa ao Codex</strong>.
         </div>
+
+        <div class="callout">
+          <span class="callout-title">O Codex sugeriu instalar o Git ou o Node.js?</span>
+          Não é obrigatório para o evento: sem o Git, só o painel de revisão das alterações fica indisponível. Se quiser instalar, peça ao próprio Codex (<em>instala o Git pra mim</em>) e autorize quando ele pedir. No Mac, se surgir a janela da Apple das "ferramentas de linha de comando", clique em <strong>Instalar</strong>.
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Etapa 4 -->
+<!-- Etapa 3 -->
 <section id="voice-ai" class="step-section">
   <div class="step-inner">
-    <div class="step-aside"><div class="big-n" aria-hidden="true">4</div></div>
+    <div class="step-aside"><div class="big-n" aria-hidden="true">3</div></div>
     <div class="step-main">
-      <div class="section-label"><span class="tag tag-req">Etapa 4 · Obrigatório</span><span class="tag tag-free">Gratuito</span></div>
+      <div class="section-label"><span class="tag tag-req">Etapa 3 · Obrigatório</span><span class="tag tag-free">Gratuito</span></div>
       <h2>Voice AI</h2>
       <p class="lead">Aplicativo da Expert Integrado para transcrever a sua voz com IA. Você aperta um atalho do teclado, fala, e o texto aparece onde o cursor estiver, em qualquer programa do Windows ou do Mac.</p>
       <figure class="video">
@@ -766,8 +713,7 @@ ul.plain li { margin: 0.3rem 0; }
       <h2>Checklist final</h2>
       <div class="checklist" id="final-checklist">
         <label class="check-item"><input type="checkbox"><span>Claude Pro contratado e logado em claude.ai <em>(ou ChatGPT Plus ou superior, no caminho Codex)</em></span></label>
-        <label class="check-item"><input type="checkbox"><span>Computador preparado: Git e Node.js instalados</span></label>
-        <label class="check-item"><input type="checkbox"><span>Claude Desktop instalado e logado, mostrando as abas Início e Code <em>(ou app do Codex logado, com uma pasta aberta)</em></span></label>
+        <label class="check-item"><input type="checkbox"><span>Claude Desktop instalado e logado, com uma pasta aberta na aba Code <em>(ou app do Codex logado, com uma pasta aberta)</em></span></label>
         <label class="check-item"><input type="checkbox"><span>Voice AI instalado e atalho funcionando <em>(ou Handy, como alternativa)</em></span></label>
       </div>
     </div>
@@ -810,7 +756,7 @@ document.querySelectorAll(".tabs .tab").forEach(function (tab) {
 
 // Mostra primeiro a aba do sistema de quem está lendo
 if (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) {
-  ["prep", "desktop", "codexapp", "voice"].forEach(function (g) {
+  ["desktop", "codexapp", "voice"].forEach(function (g) {
     var b = document.querySelector('.tabs[data-tabs="' + g + '"] [data-tab="mac"]');
     if (b) b.click();
   });
@@ -848,7 +794,7 @@ function fallback(text) {
 }
 
 // Checklist com memória neste navegador
-var CHECKLIST_KEY = "guia-instalacao-checklist-v2";
+var CHECKLIST_KEY = "guia-instalacao-checklist-v3";
 var checks = document.querySelectorAll("#final-checklist input[type=checkbox]");
 try {
   var saved = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || "[]");
